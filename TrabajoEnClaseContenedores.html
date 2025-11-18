@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contenedores</title>
+    <style>
+      .contenedor1 {
+        width: 180px;
+        height: 180px;
+        background-color: bisque;
+        border: 1px solid;
+        padding: 10px;
+        padding-bottom: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 1s;
+      }
+      .contenedor1:hover {
+        transform: rotate(360deg) translateX(80px) skewY(30deg);
+        width: 200px;
+        height: 200px;
+      }
+      .contenedor2 {
+        transition: 1s;
+        width: 380px;
+        height: 180px;
+        background-color: burlywood;
+        justify-content: center;    
+        display: flex;
+        align-items: center;
+        border: 1px solid;
+        border-radius: 15px;
+      }
+      .contenedor2:hover {
+        background-color: chocolate;
+        font-size: 20px;
+        transform: translateX(300px);
+        color: darkblue;
+        width: 400px;
+        height: 300px;
+        line-height: 25px;
+        box-shadow: 10px 10px 10px red;
+        opacity: 80%;
+        border-radius: 30px;
+      }
+      .ejercicio3 {
+        column-count: 2;
+      }
+    .rotateX {
+        transition: 5s;
+    }
+    .rotateX:hover {
+        transform: rotateX(360deg);
+    }
+    .rotateY {
+        transition: 5s;
+    }
+    .rotateY:hover {
+        transform: rotateY(360deg);
+    }
+    .rotateZ {
+        transition: 5s;
+    }
+    .rotateZ:hover {
+        transform: rotateZ(360deg);
+    }
+    </style>
+    <p>15/7</p>
+  </head>
+  <body>
+    <h1>Ejercicio 1</h1>
+    <div class="contenedor1">
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates, ex
+        consectetur ullam at explicabo sapiente aspernatur pariatur nobis hic
+        iste voluptate quod dolorem ipsa, libero minima? Possimus ipsam delectus
+        voluptatem.
+      </p>
+    </div>
+    <h1>Ejercicio 2</h1>
+    <div class="contenedor2">
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum totam
+        dolores aspernatur quod dolore quidem maiores dolor voluptas?
+        Repellendus suscipit neque amet reiciendis odio aperiam dolore, harum
+        culpa velit aliquam?Lorem ipsum, dolor sit amet consectetur adipisicing
+        elit. Molestias sequi error dolores! Quibusdam architecto, dignissimos
+        quisquam odio quia aliquam corrupti omnis, consequuntur libero voluptas
+        earum iusto sunt accusamus suscipit culpa.
+      </p>
+    </div>
+    <h1>ejercicio 3</h1>
+    <div class="ejercicio3">
+
+    </div>
+    <h1>ejercicio 4</h1>
+    <div>
+        <table>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+  </body>
+</html>

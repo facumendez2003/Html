@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <style>
+        body {
+            background: linear-gradient(to right, #40ED90, #EDD340, #4E40ED)
+        }
+
+        .borde {
+            background-image: url(https://phoneky.co.uk/thumbs/screensavers/down/misc/stars_14y1wbkq.gif);
+            border: 5px red solid;
+        }
+
+        .mover {
+            transition: 1s;
+        }
+
+        /*hay eventos que afectan a la clase*/
+        .mover:hover {
+            transform: translate(-90px, 0px);
+            /*los valores se separan por comas y el eje de Ordenada al origen esta invertido*/
+        }
+
+        .rotar {
+            transition: 1s;
+        }
+
+        .rotar:hover {
+            transform: rotate(200deg) rotate(90deg);
+            /* Deg indica grados*/
+        }
+
+        .rotarX {
+            transition: 1s;
+        }
+
+        .rotarX:hover {
+            transform: rotateX(200deg);
+        }
+
+        .rotarY {
+            transition: 1s;
+        }
+
+        .rotarY:hover {
+            transform: rotateY(200deg);
+        }
+
+        .escalar {
+            transition: 1s;
+        }
+
+        .escalar:hover {
+            transform: scale(3, 3);
+            /*Ancha y desancha la imagen*/
+        }
+
+        .escalarX {
+            transition: 1s;
+        }
+
+        .escalarX:hover {
+            transform: scaleX(3);
+        }
+
+        .escalarY {
+            transition: 1s;
+        }
+
+        .escalarY:hover {
+            transform: scaleY(3);
+        }
+
+        .inclinar {
+            transition: 1s;
+        }
+
+        .inclinar:hover {
+            transform: skew(15deg, 15deg)
+                /*Aplasta la imagen,sin mas...tambien existe SKEW en X y en Y*/
+        }
+
+        .division {
+            border-bottom: solid;
+            border-top: solid;
+            background-image: url(Imagenes/Pavada/Minios.png);
+            background-size: 150px;
+            background-position: center top;
+            background-repeat: no-repeat;
+            column-count: 2;
+            text-align: center;
+        }
+
+        .division2 {
+            border-bottom: solid;
+            border-top: solid;
+            background-size: 150px;
+            background-position: center top;
+            background-repeat: no-repeat;
+            column-count: 1;
+            text-align: center;
+        }
+
+        .leve {
+            border-bottom: solid;
+            border-top: solid;
+        }
+
+        .tit {
+            box-shadow: yellow;
+            color: rgb(41, 87, 69);
+            text-align: center;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        .sinmargen {
+            margin-top: 0;
+        }
+
+        .zoom-in {
+
+            width: 100px;
+            height: 200px;
+            transition: 20s;
+        }
+
+        .zoom-in:hover {
+            width: 500px;
+            height: 800px;
+        }
+
+        .zoom-out {
+            width: 200px;
+            height: 200px;
+            transition: 10s;
+        }
+
+        .zoom-out:hover {
+            width: 100px;
+            height: 50px;
+        }
+
+        @keyframes cambiar-color {
+            from {
+                background-color: blue;
+            }
+
+            to {
+                background-color: red;
+            }
+        }
+
+        .elemento {
+            padding: 25px;
+            /*El padding sirve para Margen interior*/
+            width: 180px;
+            height: 40px;
+            background-color: #40ED90;
+            animation-name: cambiar-color;
+            animation-duration: 2s;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="tit">Transformaciones</h1>
+    <!--dentro de las clases se pueden poner muchos nombres-->
+    <div class="division">
+        <h3 class="sinmargen">Transform:translate</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="mover borde" />
+        <h3>Transform:rotate</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde rotar" />
+        <h3>Transform:rotateX</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde rotarX" />
+        <h3>Transform:rotateY</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde rotarY" />
+        <h3>Transform:scale</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde escalar" />
+        <h3>Transform:scaleX</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde escalarX" />
+        <h3>Transform:scaleY</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde escalarY" />
+        <h3>Transform:inclinar</h3>
+        <img src="Imagenes/Pavada/Banana.png" width="200" alt="" class="borde inclinar" />
+    </div>
+    <h2 class="tit">Transiciones</h2>
+    <div class="division2">
+        <img src="Imagenes/Pavada/Globo.png" alt="" class="zoom-in">
+        <img src="Imagenes/Pavada/Pato.png" alt="" class="zoom-out">
+        <p class="elemento"> Esto es para poder hacer animaciones (goood)</p>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
